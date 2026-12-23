@@ -1,0 +1,9 @@
+{
+  "name": "mayhong1-skills",
+  "owner": { "name": "mayhong1" },
+  "metadata": { "description": "Plugins by mayhong1 for media research with Claude." },
+  "plugins": [
+    { "name": "rabbit-hole-auditor", "description": "Follows YouTube's suggestions from harmless searches and maps how fast they drift, and whether they turn toxic.", "source": "./plugins/rabbit-hole-auditor" },
+    { "name": "gather-sources", "description": "Finds new scholarly papers, trade-press pages and feed items that answer a research question and fill its named gaps, skipping what your notes already hold.", "source": "./plugins/gather-sources" }
+  ]
+}

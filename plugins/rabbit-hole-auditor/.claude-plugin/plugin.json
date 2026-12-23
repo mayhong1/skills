@@ -1,0 +1,7 @@
+{
+  "name": "rabbit-hole-auditor",
+  "version": "0.1.0",
+  "description": "Follows YouTube's suggestions from harmless searches and maps how fast they drift, and whether they turn toxic.",
+  "author": { "name": "mayhong1" },
+  "license": "MIT"
+}

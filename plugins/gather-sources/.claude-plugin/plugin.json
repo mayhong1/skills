@@ -1,0 +1,9 @@
+{
+  "name": "gather-sources",
+  "version": "0.1.0",
+  "description": "Finds new scholarly papers, trade-press pages and feed items that answer a research question and fill its named gaps, skipping what your notes already hold.",
+  "author": {
+    "name": "mayhong1"
+  },
+  "license": "MIT"
+}
