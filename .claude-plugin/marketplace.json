@@ -1,5 +1,5 @@
 {
-  "name": "mayhong1-skills",
+  "name": "mayhong1-plugins",
   "owner": { "name": "mayhong1" },
   "metadata": { "description": "Plugins by mayhong1 for media research with Claude." },
   "plugins": [

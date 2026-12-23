@@ -13,11 +13,11 @@ In Claude Code:
 
 ```
 /plugin marketplace add mayhong1/skills
-/plugin install rabbit-hole-auditor@mayhong1-skills
-/plugin install gather-sources@mayhong1-skills
+/plugin install rabbit-hole-auditor@mayhong1-plugins
+/plugin install gather-sources@mayhong1-plugins
 ```
 
-In Cowork: Customize, Plugins, Add marketplace, then enter `mayhong1/skills`.
+In Cowork: Customize, Plugins, Add, Add marketplace, then enter `mayhong1/skills`.
 
 ## rabbit-hole-auditor
 
